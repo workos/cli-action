@@ -10,6 +10,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@ee0669bd1cc54295c223e0bb666b733df41de1c5  # v2
+      - name: Test
+        run: npm test
       - name: Install CLI
         uses: ./
         id: install
